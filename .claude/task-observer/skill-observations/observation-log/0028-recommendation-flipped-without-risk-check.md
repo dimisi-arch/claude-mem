@@ -1,0 +1,24 @@
+---
+id: 28
+title: "Recommendation reversed twice because irreversible-step risk and unused resources were checked only on request"
+status: open
+type: open-source
+skill: []
+proposes_skill: [decision-double-check]
+target_file: []
+siblings_checked: "none"
+area: "advice with an irreversible step and a limited budget"
+date: 2026-12-29
+session_context: "Planning purchases in a branching upgrade tree for a mobile game, two currencies"
+parked_until:
+resolved:
+resolution:
+reference:
+commands_verified: "none"
+---
+
+**Issue:** The advice on resetting an upgrade tree went from "no" to "yes, if refunded" to "no". The user had to ask for a second look. That pass found three things the earlier answer missed: a reported loss risk tied to the reset, locked nodes with hidden conditions, and options payable at once with the currency the user had left over.
+
+**Suggested improvement:** Before recommending an irreversible step, run three checks: search for reported losses of that exact step, test every item in the plan against its unlock conditions, and list what the leftover resources can buy right now. Give the reversible route first.
+
+**Principle:** Advice that includes an irreversible step needs a risk search and a check of the reversible alternative before it is given, not after the user asks for a review.
