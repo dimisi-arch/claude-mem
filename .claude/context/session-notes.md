@@ -12,12 +12,9 @@ Verify time-sensitive state (connections, webhooks) with the Make tools first.
   convert before quoting (CEST = UTC+2, CET = UTC+1).
 - Not a developer: explain steps plainly, give copy-paste commands, ask before
   anything hard to undo.
-- **Voice message with every answer** (standing): flowing spoken German, numbers as
-  words, no links. Always run `uv run --with edge-tts --with faster-whisper python
-  .claude/scripts/vorlesen.py in.txt out.mp3 --check`, fix every mispronounced word in
-  its PRONUNCIATION list and rerun until clean, then SendUserFile. Voice pitch is right.
-  If Microsoft's voice answers 403 (cloud), the script switches to the offline Piper voice
-  by itself (`--engine piper` forces it). Videos use Fish Audio, not this script.
+- **No voice messages** (user's decision 2026-12-30, replaces "with every answer"): text and
+  images only. Make one only when asked: skill `voice-summary`, `.claude/scripts/vorlesen.py`
+  with `--check`. Videos use Fish Audio, not this script.
 
 ## Projects (private repos since 2026-10-10)
 
